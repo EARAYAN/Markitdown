@@ -1,5 +1,6 @@
 # MarkItDown Studio
-<img width="500" height="500" alt="logo" src="https://github.com/user-attachments/assets/b6fdf1ad-febf-4edf-8091-841adda51bbc" />
+<img width="500" height="50
+  " alt="logo" src="https://github.com/user-attachments/assets/b6fdf1ad-febf-4edf-8091-841adda51bbc" />
 
 A dark-mode Windows app that converts documents to Markdown for Obsidian.
 It can also shrink large PDFs and pull out their images.
